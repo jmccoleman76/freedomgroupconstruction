@@ -23,7 +23,21 @@
   },
   "areaServed": [
     { "@type": "City", "name": "Charlotte" },
-    { "@type": "AdministrativeArea", "name": "Mecklenburg County" }
+    { "@type": "AdministrativeArea", "name": "Mecklenburg County" },
+    { "@type": "City", "name": "Concord" },
+    { "@type": "City", "name": "Gastonia" },
+    { "@type": "City", "name": "Huntersville" },
+    { "@type": "City", "name": "Indian Trail" },
+    { "@type": "City", "name": "Matthews" },
+    { "@type": "City", "name": "Mooresville" },
+    { "@type": "City", "name": "Mount Holly" },
+    { "@type": "City", "name": "Pineville" },
+    { "@type": "City", "name": "Stallings" },
+    { "@type": "City", "name": "Waxhaw" },
+    { "@type": "City", "name": "Fort Mill" },
+    { "@type": "City", "name": "Lake Wylie" },
+    { "@type": "City", "name": "Rock Hill" },
+    { "@type": "City", "name": "Tega Cay" }
   ]
 }
 </script>
@@ -89,6 +103,10 @@ p { margin: 0; }
 .statement p em { font-style: normal; color: var(--gold); }
 .statement .label { display: block; margin-bottom: 28px; }
 .plain { padding-top: clamp(20px, 3vw, 40px); }
+.area { border-top: 1px solid var(--line); padding: clamp(64px, 8vw, 110px) 0; }
+.area .wrap { display: grid; gap: 14px; }
+.area p:not(.label) { color: var(--grey); max-width: 46em; }
+.area p b { color: var(--white); font-weight: 500; }
 
 .chapter { min-height: max(560px, 82vh); }
 .chapter .copy { display: grid; gap: 18px; padding-bottom: 60px; max-width: 760px; }
@@ -167,7 +185,7 @@ footer a { color: var(--grey); }
       <div class="copy">
         <p class="label">General contractor · Charlotte, North Carolina</p>
         <h1 id="hero-h">From a new floor to a new home.</h1>
-        <p class="lede">Freedom Group Construction builds and remodels houses across Charlotte.</p>
+        <p class="lede">Freedom Group Construction builds and remodels houses across the Charlotte area, in North and South Carolina.</p>
         <div class="cta">
           <a class="btn" href="#estimate">Request an estimate</a>
           <a class="btn line" href="tel:+19804003374">Call or text 980-400-3374</a>
@@ -177,7 +195,7 @@ footer a { color: var(--grey); }
         <li><b>State licensed</b>NC GC No. 102449</li>
         <li><b>Fully insured</b>Every job</li>
         <li><b>30+ years</b>Experience</li>
-        <li><b>Charlotte</b>Mecklenburg County</li>
+        <li><b>Charlotte area</b>North and South Carolina</li>
       </ul>
     </div>
   </section>
@@ -311,6 +329,15 @@ footer a { color: var(--grey); }
           <p>Thanks. We will contact you to schedule a site visit. If it is urgent, call or text 980-400-3374.</p>
         </div>
       </form>
+    </div>
+  </section>
+
+  <section class="area" id="area" aria-labelledby="area-h">
+    <div class="wrap">
+      <p class="label">Service area</p>
+      <h2 id="area-h" style="margin-top:18px">Charlotte and the towns around it.</h2>
+      <p><b>North Carolina:</b> Charlotte, Ballantyne, Concord, Gastonia, Huntersville, Indian Trail, Matthews, Mooresville, Mount Holly, Pineville, Stallings and Waxhaw.</p>
+      <p><b>South Carolina:</b> Fort Mill, Lake Wylie, Rock Hill and Tega Cay.</p>
     </div>
   </section>
 
